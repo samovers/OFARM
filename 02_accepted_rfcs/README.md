@@ -62,6 +62,7 @@ This README is a complete local file index for the folder. It does not promote, 
 ### Accepted closure notes
 
 - `OFARM_Capability_Manifest_Currentness_Closure_Note_v0_1.md`
+- `OFARM_Fictional_O08_Pending_Pruning_Evidence_Use_Closure_Note_v0_1.md`
 - `OFARM_Partner_Output_Surface_Governance_Boundary_Closure_Note_v0_1.md`
 - `OFARM_RuntimeSurfaceContract_Currentness_Closure_Note_v0_1.md`
 - `OFARM_RuntimeSurface_Deployment_Instance_and_Release_Traceability_Closure_Note_v0_1.md`

@@ -4,7 +4,7 @@ Metadata:
 
 - derivedFrom: `02_accepted_rfcs/README.md`
 - sourceAuthorityPaths: `02_accepted_rfcs/`
-- generatedOrCuratedAt: `2026-06-11T21:31:37Z`
+- generatedOrCuratedAt: `2026-12-21T17:27:06Z`
 - doNotOverrideCanonicalAuthority: true
 - semanticLawChanged: false
 - activeAuthorityContentModified: false
@@ -22,6 +22,7 @@ Artifact kinds:
 
 - Accepted RFCs: `*_RFC_v0_1.md` files in `02_accepted_rfcs/`, including closure RFCs.
 - Accepted closure notes: `*_Closure_Note_v0_1.md` files.
+  - The [fictional O08 pruning rule v0.1](../OFARM_Fictional_O08_Pending_Pruning_Evidence_Use_Closure_Note_v0_1.md) takes effect only on an expressly approved acceptance merge.
 - Accepted addenda: files under `02_accepted_rfcs/addenda/`.
 - Accepted matrices: `OFARM_Authority_Action_Matrix_v0_1.md`.
 - Other accepted governance records: none identified in the source README for this phase.
